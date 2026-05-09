@@ -192,11 +192,15 @@ export default function Home() {
           <p>Copyright (c) 2026 Omar Gaal. All rights reserved.</p>
           <div className="flex gap-5 font-bold">
             <a href="mailto:omargaal123@gmail.com">Email</a>
-            <a href="https://github.com/" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/omar-gaal"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <a
-              href="https://www.linkedin.com/"
+              href="https://www.linkedin.com/in/omar-gaal-249664257/"
               target="_blank"
               rel="noreferrer"
             >
